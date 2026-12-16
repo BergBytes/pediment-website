@@ -21,8 +21,8 @@
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"fontSize":"sm","layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"},"metadata":{"name":"Footer links"}} -->
 <div class="wp-block-group has-sm-font-size">
 <!-- wp:navigation {"overlayMenu":"never","layout":{"type":"flex","orientation":"horizontal","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"var:preset|spacing|40"},"typography":{"fontWeight":"400"}},"textColor":"foreground-soft","fontSize":"sm"} -->
-<!-- wp:navigation-link {"label":"Docs","url":"https://github.com/Bergert-Digital/pediment/tree/main/docs","kind":"custom"} /-->
-<!-- wp:navigation-link {"label":"GitHub","url":"https://github.com/Bergert-Digital/pediment","kind":"custom"} /-->
+<!-- wp:navigation-link {"label":"Docs","url":"https://github.com/BergBytes/pediment/tree/main/docs","kind":"custom"} /-->
+<!-- wp:navigation-link {"label":"GitHub","url":"https://github.com/BergBytes/pediment","kind":"custom"} /-->
 <!-- /wp:navigation -->
 
 <!-- wp:pediment/legal-links /-->

@@ -351,11 +351,11 @@
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-pill-arrow"} -->
-<div class="wp-block-button is-style-pill-arrow"><a class="wp-block-button__link wp-element-button" href="https://github.com/Bergert-Digital/pediment/blob/main/docs/client-sites.md">Read the guide</a></div>
+<div class="wp-block-button is-style-pill-arrow"><a class="wp-block-button__link wp-element-button" href="https://github.com/BergBytes/pediment/blob/main/docs/client-sites.md">Read the guide</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-github"} -->
-<div class="wp-block-button is-style-github"><a class="wp-block-button__link wp-element-button" href="https://github.com/Bergert-Digital/pediment">View on GitHub</a></div>
+<div class="wp-block-button is-style-github"><a class="wp-block-button__link wp-element-button" href="https://github.com/BergBytes/pediment">View on GitHub</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 

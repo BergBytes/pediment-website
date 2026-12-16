@@ -9,6 +9,6 @@ permissions:
 
 jobs:
   release:
-    uses: Bergert-Digital/pediment/.github/workflows/client-release.yml@main
+    uses: BergBytes/pediment/.github/workflows/client-release.yml@main
     with:
       tag: ${{ github.ref_name }}
