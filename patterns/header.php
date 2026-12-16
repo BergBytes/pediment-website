@@ -18,7 +18,7 @@
 
 <!-- wp:buttons {"className":"pw-header-actions","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
 <div class="wp-block-buttons pw-header-actions"><!-- wp:button {"className":"is-style-github-link"} -->
-<div class="wp-block-button is-style-github-link"><a class="wp-block-button__link wp-element-button" href="https://github.com/Bergert-Digital/pediment">GitHub</a></div>
+<div class="wp-block-button is-style-github-link"><a class="wp-block-button__link wp-element-button" href="https://github.com/BergBytes/pediment">GitHub</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-pill"} -->

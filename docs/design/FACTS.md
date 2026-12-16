@@ -19,7 +19,7 @@ pediment-repo paths unless marked otherwise. Website copy must stay inside these
 |---|---|---|
 | **Pediment plugin** | The shared WordPress site engine, installed on every client site. Updates itself from wp-admin. | `docs/VISION.md`, `plugin/src/Updater.php` |
 | **Client theme** | A standalone block theme per client: the brand (`theme.json`), one content pattern per page, the seed manifest, optional own styles and blocks. By default no PHP, no build step, no Composer. | `docs/client-sites.md`, `client-kit/scripts/scaffold.mjs` |
-| **Client kit** | A Claude Code plugin: `/pediment:start`, `/pediment:port-page`, `/pediment:launch`. Install: `/plugin marketplace add Bergert-Digital/pediment`, then `/plugin install pediment@pediment`. Needs Docker, Node 20+, git (`gh` only for the GitHub remote). | `docs/client-sites.md:25-28`, `client-kit/skills/start/SKILL.md` |
+| **Client kit** | A Claude Code plugin: `/pediment:start`, `/pediment:port-page`, `/pediment:launch`. Install: `/plugin marketplace add BergBytes/pediment`, then `/plugin install pediment@pediment`. Needs Docker, Node 20+, git (`gh` only for the GitHub remote). | `docs/client-sites.md:25-28`, `client-kit/skills/start/SKILL.md` |
 
 ## How the work splits between plugin and theme
 
@@ -101,6 +101,6 @@ client, through normal WordPress mechanisms. No parent or child theme, no plugin
 ## Facts the page may state
 
 - WordPress 6.9+, PHP 8.1+, GPL-2.0-or-later, open source:
-  https://github.com/Bergert-Digital/Pediment
+  https://github.com/BergBytes/pediment
 - 1 plugin, 7 extra blocks, 19 named styles, 8 MCP tools, 7 templates, a launch checklist with
   40 items, no build step in a client theme **by default**.

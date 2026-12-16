@@ -35,7 +35,7 @@ return array(
 				array( 'url' => '/#goal', 'label' => 'Why' ),
 				array( 'url' => '/#plugins', 'label' => 'What it does' ),
 				array( 'url' => '/#how', 'label' => 'How it works' ),
-				array( 'url' => 'https://github.com/Bergert-Digital/pediment/tree/main/docs', 'label' => 'Docs' ),
+				array( 'url' => 'https://github.com/BergBytes/pediment/tree/main/docs', 'label' => 'Docs' ),
 			),
 		),
 	),
