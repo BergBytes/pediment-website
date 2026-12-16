@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.5.1](https://github.com/BergBytes/pediment-website/compare/v1.5.0...v1.5.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* point references to the BergBytes GitHub org ([aca6c80](https://github.com/BergBytes/pediment-website/commit/aca6c8042ad646c79a23218b66ff09e76b046f83))
+* point references to the BergBytes GitHub org ([f04e042](https://github.com/BergBytes/pediment-website/commit/f04e0423797a922bbfb35124788d8cd16d419e42))
+* point references to the BergBytes GitHub org ([de4503d](https://github.com/BergBytes/pediment-website/commit/de4503d3795d6222a41cb1f718152007b88df3db))
+
 ## [1.5.0](https://github.com/Bergert-Digital/pediment-website/compare/v1.4.0...v1.5.0) (2026-12-04)
 
 
