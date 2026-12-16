@@ -8,7 +8,7 @@ pedimenttheme.com. The new site started from a fresh seed; no content was copied
 | Host | `bcloud-2` (91.99.59.44), Hetzner Cloud, old Bergert Digital account (hcloud context `bcloud`) |
 | Coolify | project "Pediment", environment `production`, service "Pediment Website" (uuid `vf7j8qnhabl0jpvnpqujljxr`) |
 | Stack | `docker-compose.yml` in this folder: `wordpress:7.1.5-php8.3-apache` + `mariadb:11.4.14`, named volumes `wp_html` and `db_data` |
-| Software | Pediment plugin 6.11.0, MCP Adapter 0.7.0, theme `pediment-website` 1.5.0 (since 2026-12-04) |
+| Software | Pediment plugin 6.11.0, MCP Adapter 0.7.0, theme `pediment-website` 1.5.1 (since 2026-12-16) |
 | Domains | `https://pediment.dev` (canonical), `https://www.pediment.dev` (WordPress redirects it to the apex). The old `https://pedimenttheme.com` and `https://www.pedimenttheme.com` reach the same container; Apache answers them with a 301 to the same path on pediment.dev (vhost `pedimenttheme-redirect.conf` in `docker-compose.yml`). Let's Encrypt via Coolify's Traefik. |
 | DNS | Hetzner Cloud DNS zone `pediment.dev` (context `bcloud`, zone 1734274). `@` and `www` A → 91.99.59.44, no AAAA (like the other fleet domains), `@` TXT `v=spf1 -all` (no mail). Registrar: BergBytes konsoleH account, name servers hydrogen/oxygen/helium.ns.hetzner. Old domain: Cloud DNS zone `pedimenttheme.com` (context `bcloud`, zone 1368440, name servers ns1.your-server.de and the second-ns pair). Since 2026-12-03 its `@` and `www` A → 91.99.59.44, no AAAA. `@` TXT `v=spf1 -all`, no MX (no mail). Registrar: the old konsoleH account, as a plain domain registration. Its webhosting "Pediment" (www721) was cancelled on 2026-12-03 (T26480791). |
 | WordPress admin | https://pediment.dev/wp-admin, user `pediment`. Password: 1Password Private, "pediment.dev WordPress Admin". |
@@ -50,6 +50,13 @@ wp pediment seed --dry-run && wp pediment seed                                  
 
 The 2026-12-04 rollout kept the database dump and the old content in
 `/root/pediment-rollout-20261204/` on bcloud-2.
+
+On 2026-12-16 the repos moved to the GitHub org BergBytes. The links in the home page, header,
+footer and menu were changed in place with
+`wp search-replace "github.com/Bergert-Digital/" "github.com/BergBytes/" wp_posts --include-columns=post_content`
+(11 replacements). The old content and a `wp_posts` dump are in
+`/root/pediment-bergbytes-links-20261216/` on bcloud-2. The WordPress container has no
+`mariadb-dump`; dump from the mariadb container with `$MARIADB_ROOT_PASSWORD`.
 
 ## Change the stack
 
